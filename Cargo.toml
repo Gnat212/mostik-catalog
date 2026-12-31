@@ -1,6 +1,6 @@
 [package]
 name = "mostik-catalog"
-version = "0.2.1"
+version = "0.2.2"
 edition = "2024"
 license = "MIT"
 publish = false
@@ -8,8 +8,8 @@ description = "Checks the plugins of Mostik's catalog and builds the signed cata
 
 [dependencies]
 # Same checks as Mostik runs on install.
-mostik-plugin-api = { git = "https://github.com/mostik-dev/Mostik", branch = "plugins" }
-mostik-plugin-host = { git = "https://github.com/mostik-dev/Mostik", branch = "plugins" }
+mostik-plugin-api = { git = "https://github.com/mostik-dev/Mostik", branch = "dev" }
+mostik-plugin-host = { git = "https://github.com/mostik-dev/Mostik", branch = "dev" }
 # Same version as mostik-plugin-host; reads the contract version.
 wasmi = { version = "2.0.3", default-features = false, features = ["std", "validate"] }
 minisign = "0.10"
