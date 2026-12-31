@@ -349,7 +349,7 @@ checksum = "871285dc19d8d0ebe0eef3d0e99a205f2a71363b122632cbbfa4a6c370a960ce"
 
 [[package]]
 name = "mostik-catalog"
-version = "0.2.1"
+version = "0.2.2"
 dependencies = [
  "base64",
  "minisign",
@@ -366,18 +366,19 @@ dependencies = [
 
 [[package]]
 name = "mostik-plugin-api"
-version = "0.8.1"
-source = "git+https://github.com/mostik-dev/Mostik?branch=plugins#8735a2d7f272774da640a6c74db77b1f552f8d14"
+version = "0.13.0"
+source = "git+https://github.com/mostik-dev/Mostik?branch=dev#4c2cb1cd4f19d40a3080d39c561c1cd42cb178ab"
 dependencies = [
  "serde",
  "serde_json",
+ "unicode-normalization",
  "unicode-width",
 ]
 
 [[package]]
 name = "mostik-plugin-host"
-version = "0.8.1"
-source = "git+https://github.com/mostik-dev/Mostik?branch=plugins#8735a2d7f272774da640a6c74db77b1f552f8d14"
+version = "0.13.0"
+source = "git+https://github.com/mostik-dev/Mostik?branch=dev#4c2cb1cd4f19d40a3080d39c561c1cd42cb178ab"
 dependencies = [
  "base64",
  "idna",
@@ -665,6 +666,12 @@ dependencies = [
 ]
 
 [[package]]
+name = "tinyvec"
+version = "1.13.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "fd3ca314f692efd6c868f8408f53fe444634a845f96c028b97d35f6a1f79f0ee"
+
+[[package]]
 name = "toml"
 version = "1.2.3+spec-1.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -714,6 +721,15 @@ name = "unicode-ident"
 version = "1.0.27"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563"
+
+[[package]]
+name = "unicode-normalization"
+version = "0.1.26"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "75cd3fb03d5288b3ba9a1ee103ac7e9cbb59f0b03d64f8ddfcc04dd42758a85d"
+dependencies = [
+ "tinyvec",
+]
 
 [[package]]
 name = "unicode-width"
