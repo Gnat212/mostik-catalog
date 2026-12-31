@@ -1,0 +1,11 @@
+id = "chats.backgrounds"
+repo = "mostik-dev/mostik-plugin-chat-backgrounds"
+asset = "mostik_plugin_chat_backgrounds.wasm"
+publisher = "RWSVidyLCm9SC098UY/6AoNNLpq9eexQ3FuWrmqq8CWDy808iD55EC2i"
+official = true
+
+[[release]]
+tag = "v1.0.0"
+commit = "4c87bbff3efc56adf882a19af4d4c056ba5bf26c96abbaa90277e0b7e23d7b34"
+sha256 = "0dc95aa24facd1987aa691217acf277b31fa60ea6261edd29d1b2a88f5127150"
+mostik = "0.13.0"
